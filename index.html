@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ujjwal Mishra | Cloud DevOps Engineer</title>
+<meta name="description" content="Cloud DevOps Engineer with 7+ years of experience in Azure landing zones, cloud migration, Terraform and CI/CD automation.">
+<meta property="og:title" content="Ujjwal Mishra | Cloud DevOps Engineer">
+<meta property="og:description" content="Azure landing zones, cloud migration, Terraform, CI/CD and Zero Trust.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0b1020; --bg2:#111832; --card:#151d3b; --line:#26305a;
+    --text:#e6e9f5; --muted:#9aa3c7; --accent:#4cc2ff; --accent2:#7c8cff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.65;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+
+  header.nav{
+    position:sticky;top:0;z-index:10;
+    background:rgba(11,16,32,.85);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .logo{font-weight:700;letter-spacing:.3px}
+  .logo span{color:var(--accent)}
+  .nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem}
+  .nav ul a{color:var(--muted)}
+  .nav ul a:hover{color:var(--text);text-decoration:none}
+
+  .hero{
+    padding:110px 0 90px;
+    background:radial-gradient(900px 400px at 80% -10%,rgba(76,194,255,.18),transparent),
+               radial-gradient(700px 400px at 0% 0%,rgba(124,140,255,.15),transparent);
+  }
+  .tag{
+    display:inline-block;font-size:.8rem;color:var(--accent);
+    border:1px solid var(--line);padding:4px 12px;border-radius:999px;margin-bottom:22px;
+    background:rgba(76,194,255,.07);
+  }
+  .hero h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;margin-bottom:12px}
+  .hero h1 span{
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero h2{font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:500;color:var(--muted);margin-bottom:22px}
+  .hero p{max-width:680px;color:var(--muted);margin-bottom:30px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    padding:11px 22px;border-radius:10px;font-weight:600;font-size:.95rem;
+    border:1px solid var(--line);color:var(--text);
+  }
+  .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#071024;border:none}
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:48px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .stat b{display:block;font-size:1.7rem;color:var(--accent)}
+  .stat small{color:var(--muted)}
+
+  section{padding:76px 0}
+  section.alt{background:var(--bg2)}
+  .eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+  h3.title{font-size:1.9rem;margin-bottom:30px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h4{margin-bottom:10px;font-size:1.02rem}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    font-size:.82rem;padding:5px 11px;border-radius:999px;
+    background:rgba(124,140,255,.12);border:1px solid var(--line);color:var(--text);
+  }
+
+  .timeline{border-left:2px solid var(--line);margin-left:6px;padding-left:28px}
+  .job{position:relative;margin-bottom:40px}
+  .job::before{
+    content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 4px var(--bg);
+  }
+  section.alt .job::before{box-shadow:0 0 0 4px var(--bg2)}
+  .job .when{font-size:.85rem;color:var(--accent)}
+  .job h4{font-size:1.2rem;margin:2px 0}
+  .job .org{color:var(--muted);margin-bottom:10px}
+  .job ul{padding-left:18px;color:var(--muted)}
+  .job li{margin-bottom:6px}
+
+  .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .cert{display:flex;gap:14px;align-items:center}
+  .badge{
+    flex:none;width:46px;height:46px;border-radius:12px;
+    display:grid;place-items:center;font-weight:700;font-size:.8rem;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));color:#071024;
+  }
+  .cert small{color:var(--muted)}
+
+  .contact{text-align:center}
+  .contact p{color:var(--muted);max-width:560px;margin:0 auto 26px}
+  footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+  .reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
+  .reveal.show{opacity:1;transform:none}
+
+  @media(max-width:640px){.nav ul{display:none}.hero{padding:70px 0 60px}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="logo">UJJWAL<span>.</span>MISHRA</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">Open to opportunities</span>
+    <h1>Hi, I'm <span>Ujjwal Mishra</span></h1>
+    <h2>Cloud DevOps Engineer · Azure Landing Zones · Migration · Infrastructure as Code</h2>
+    <p>
+      I design and build secure, scalable and resilient Azure environments. With 7+ years in cloud
+      infrastructure, I help enterprises migrate workloads, automate delivery with Terraform and CI/CD,
+      and run platforms that are highly available and disaster-recovery ready.
+    </p>
+    <div class="btns">
+      <a class="btn primary" href="#experience">View experience</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>7+</b><small>Years in cloud infrastructure</small></div>
+      <div class="stat"><b>3</b><small>Azure &amp; AI certifications</small></div>
+      <div class="stat"><b>Azure</b><small>Primary cloud platform</small></div>
+      <div class="stat"><b>IaC</b><small>Terraform-first delivery</small></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap reveal">
+    <div class="eyebrow">About</div>
+    <h3 class="title">What I do</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Azure Landing Zones</h4>
+        <p style="color:var(--muted)">Building enterprise-ready foundations aligned with the Azure Cloud Adoption Framework: hub-and-spoke networking, governance and security standards.</p>
+      </div>
+      <div class="card">
+        <h4>Cloud Migration</h4>
+        <p style="color:var(--muted)">Discovery, assessment, planning and execution of Rehost and Refactor migrations for enterprise applications.</p>
+      </div>
+      <div class="card">
+        <h4>DevOps &amp; Automation</h4>
+        <p style="color:var(--muted)">Terraform modules and GitLab / Azure DevOps pipelines with quality gates and DevSecOps controls for repeatable infrastructure delivery.</p>
+      </div>
+      <div class="card">
+        <h4>Resilience &amp; Operations</h4>
+        <p style="color:var(--muted)">HA and DR environments, operational acceptance testing, monitoring with Datadog, and clear runbooks for smooth handover.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap reveal">
+    <div class="eyebrow">Skills</div>
+    <h3 class="title">Tech stack</h3>
+    <div class="grid">
+      <div class="card"><h4>Cloud</h4><div class="chips">
+        <span class="chip">Microsoft Azure</span><span class="chip">Azure CAF</span><span class="chip">Landing Zones</span><span class="chip">GCP (support)</span></div></div>
+      <div class="card"><h4>Infrastructure as Code</h4><div class="chips">
+        <span class="chip">Terraform</span><span class="chip">Azure PowerShell</span></div></div>
+      <div class="card"><h4>DevOps &amp; CI/CD</h4><div class="chips">
+        <span class="chip">GitLab</span><span class="chip">Azure DevOps</span><span class="chip">GitHub</span><span class="chip">Trunk-based development</span><span class="chip">DevSecOps</span></div></div>
+      <div class="card"><h4>Containers &amp; Platforms</h4><div class="chips">
+        <span class="chip">AKS</span><span class="chip">Azure Container Apps</span><span class="chip">Databricks</span><span class="chip">ADF</span><span class="chip">SQL Managed Instance</span></div></div>
+      <div class="card"><h4>Networking</h4><div class="chips">
+        <span class="chip">Virtual Networks</span><span class="chip">Azure Firewall</span><span class="chip">Front Door</span><span class="chip">Application Gateway</span><span class="chip">VPN Gateway</span><span class="chip">NSG / UDR</span><span class="chip">Private Endpoints</span></div></div>
+      <div class="card"><h4>Identity &amp; Security</h4><div class="chips">
+        <span class="chip">Microsoft Entra ID</span><span class="chip">RBAC</span><span class="chip">Zero Trust</span><span class="chip">Key Vault</span><span class="chip">Prisma Cloud remediation</span></div></div>
+      <div class="card"><h4>Monitoring &amp; Tools</h4><div class="chips">
+        <span class="chip">Datadog</span><span class="chip">Azure Monitor</span><span class="chip">Splunk</span><span class="chip">ServiceNow</span><span class="chip">Confluence</span><span class="chip">Lucidchart</span><span class="chip">GitHub Copilot</span></div></div>
+      <div class="card"><h4>Documentation</h4><div class="chips">
+        <span class="chip">HLD / LLD</span><span class="chip">Network diagrams</span><span class="chip">Runbooks</span><span class="chip">OAT</span><span class="chip">KB articles</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap reveal">
+    <div class="eyebrow">Experience</div>
+    <h3 class="title">Where I've worked</h3>
+    <div class="timeline">
+
+      <div class="job">
+        <div class="when">Dec 2024 – Present</div>
+        <h4>Consultant, Public Cloud Professional</h4>
+        <div class="org">Infosys · Infrastructure Management</div>
+        <ul>
+          <li>Led Rehost and Refactor migrations of enterprise applications to Azure, including discovery and assessment of dependencies and readiness.</li>
+          <li>Designed and implemented Azure infrastructure with Terraform modules aligned to landing zone architecture and enterprise security standards.</li>
+          <li>Built hub-and-spoke networks with VNet peering, Azure Firewall, Application Gateway, VPN Gateway, NSGs, UDRs and private endpoints.</li>
+          <li>Deployed AKS, Azure Container Apps, Front Door, ADF and Databricks as part of enterprise transformation programmes.</li>
+          <li>Developed GitLab CI/CD pipelines with quality gates, vulnerability scanning, secret detection and deployment governance.</li>
+          <li>Automated HA and DR deployments, and ran operational acceptance and disaster recovery testing.</li>
+          <li>Produced runbooks, network diagrams, BOMs and handover documentation for operations teams.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="when">Nov 2021 – Dec 2024</div>
+        <h4>Infra Managed Service Analyst</h4>
+        <div class="org">Accenture</div>
+        <ul>
+          <li>Automated routine admin tasks with Azure PowerShell, such as orphaned disk and snapshot clean-up and tag management.</li>
+          <li>Delivered NSG and AKS changes through Terraform and Azure DevOps pipelines, resolving plan errors during pull requests.</li>
+          <li>Troubleshot AKS issues (pod failures, ingress, resource pressure, image pull errors) and supported App Service, Key Vault and private endpoints.</li>
+          <li>Remediated Prisma Cloud findings: encryption, private endpoints, storage and Key Vault access, network security.</li>
+          <li>Managed VM backups, restores and Azure Site Recovery; built Azure Resource Graph dashboards for the cloud team.</li>
+          <li>Supported GCP service accounts, firewall rules and VPC connectivity.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="when">Jul 2019 – Nov 2021</div>
+        <h4>System Engineer</h4>
+        <div class="org">Tata Consultancy Services</div>
+        <ul>
+          <li>Administered Azure IaaS environments and kept cloud services healthy.</li>
+          <li>Scheduled VM patching with Update Manager, configured alerts in Azure Monitor and connected VMs to Log Analytics.</li>
+          <li>Handled OS disk swaps, snapshots and rescue VMs during incident troubleshooting.</li>
+          <li>Cut costs through resource clean-up, reserved instances and VM right-sizing.</li>
+          <li>Managed users, groups and custom-role RBAC assignments.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="certs" class="alt">
+  <div class="wrap reveal">
+    <div class="eyebrow">Certifications</div>
+    <h3 class="title">Credentials &amp; education</h3>
+    <div class="certs">
+      <div class="card cert"><div class="badge">AZ-400</div><div><b>Azure DevOps Engineer Expert</b><br><small>Microsoft</small></div></div>
+      <div class="card cert"><div class="badge">AI-900</div><div><b>Azure AI Fundamentals</b><br><small>Microsoft</small></div></div>
+      <div class="card cert"><div class="badge">AZ-900</div><div><b>Azure Fundamentals</b><br><small>Microsoft</small></div></div>
+      <div class="card cert"><div class="badge">B.Tech</div><div><b>Information Technology</b><br><small>Dr. A.P.J. Abdul Kalam Technical University, 2019</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="eyebrow">Contact</div>
+    <h3 class="title">Let's connect</h3>
+    <p>Interested in Azure landing zones, migrations or DevOps automation? I'd be glad to hear from you.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="mailto:ujjwalmishra615@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/ujjwalmishra615" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Ujjwal Mishra</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); }
+  }), {threshold:.08});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
